@@ -1,0 +1,6 @@
+{
+  "name": "NEEV The Foundation – Coaching Institute Digital Platform",
+  "description": "Enterprise-grade multi-portal coaching institute website, LMS, online examination engine, parent portal, faculty workspace, admission CRM, and ERP for NEEV The Foundation in Sonipat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

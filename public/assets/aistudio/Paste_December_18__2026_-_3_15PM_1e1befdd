@@ -1,0 +1,1167 @@
+# Build NEEV The Foundation – Advanced Coaching Institute Digital Platform
+
+Act as a senior full-stack software engineer, UI/UX designer, product architect, database architect and EdTech product specialist.
+
+Build a premium, enterprise-grade, fully responsive, multi-page coaching institute website and management platform for **NEEV The Foundation**.
+
+Take functional and design inspiration from leading educational platforms such as ALLEN Digital, Physics Wallah, Aakash and modern SaaS dashboards. However, create an original visual identity, layout and branding. Do not directly copy any existing platform.
+
+The final product must look like a professionally developed, production-quality EdTech platform suitable for a live client demonstration.
+
+Do not build only a landing page. Build a complete interconnected application with functional navigation, realistic demonstration data, multiple pages, interactive dashboards and role-based portals.
+
+## 1. Institute information
+
+**Institute Name:** NEEV The Foundation
+
+**Tagline:** Strong Foundations. Extraordinary Futures.
+
+**Institute Type:** Offline coaching institute with digital learning and academic management facilities.
+
+**Address:** 1st Floor, Bharat Hospital Complex, Sector-14, Sonipat, Haryana – 131001, India.
+
+**Contact Numbers:**
+- +91 83548 57000
+- +91 95996 63606
+
+**Operating Hours:**
+- Monday–Saturday: 9:30 AM – 7:00 PM
+- Sunday: 9:30 AM – 4:00 PM
+
+**Academic Programs:**
+- IIT-JEE Main
+- IIT-JEE Advanced
+- NEET UG
+- JEE Dropper Programs
+- NEET Dropper Programs
+- Foundation Courses for Classes 6–10
+- Classes 11–12 Academic Programs
+- Olympiad Preparation
+- NTSE Preparation
+- CUET
+- IPMAT
+- CA Foundation
+- Law Entrance Preparation
+- Commerce Programs
+
+Include a NEEV Talent Search Examination scholarship module with configurable scholarships of up to 100%.
+
+Treat course availability, fees, faculty information, student achievements, scholarship dates and admission schedules as configurable demonstration content until verified by the institute.
+
+## 2. Technology stack
+
+Use the following technology stack:
+
+- React with TypeScript
+- Vite
+- Tailwind CSS
+- shadcn/ui components
+- Lucide React icons
+- React Router
+- Recharts for data visualization
+- Framer Motion for subtle animations
+- React Hook Form and Zod for form validation
+- TanStack Query where appropriate
+- Supabase-ready authentication and database architecture
+- PostgreSQL database
+- Cloudflare Pages-compatible frontend deployment
+- Cloudflare Workers or Supabase Edge Functions for secure backend operations
+- Cloudflare R2-compatible file storage
+- Razorpay-ready payment integration
+
+For the demonstration, implement a centralized mock data service and localStorage persistence so that the complete application can function without requiring API keys, a live database or paid services.
+
+Separate the demonstration data layer from the actual application logic so it can easily be replaced with Supabase later.
+
+Do not expose secrets, service-role keys or payment credentials in frontend code.
+
+## 3. Premium visual identity
+
+Create a distinctive and professional educational brand.
+
+Use the following design system:
+
+- Primary color: Deep navy blue (#0B1739)
+- Secondary color: Royal blue (#2563EB)
+- Accent color: Golden amber (#F5B942)
+- Background: Off-white (#F8FAFC)
+- Text: Dark slate
+- Success: Emerald green
+- Error: Red
+
+Use a modern typography combination such as Manrope for headings and Inter for body text.
+
+Design requirements:
+
+- Premium educational website appearance
+- Strong typography and clear visual hierarchy
+- Spacious layouts
+- High-quality educational imagery
+- Consistent rounded cards
+- Subtle shadows
+- Professional icons
+- Smooth page transitions
+- Tasteful scroll animations
+- Interactive hover effects
+- Skeleton loading states
+- Empty states
+- Toast notifications
+- Accessible form controls
+- Mobile-first responsive layouts
+- Dark mode for authenticated dashboards
+
+Avoid excessive gradients, unnecessary glassmorphism, generic AI-generated layouts, excessive animations and oversized rounded elements.
+
+Create a professional text-based NEEV brand mark as a temporary placeholder, with the ability to replace it with the official logo later.
+
+## 4. Public website navigation
+
+Create a sticky, responsive navigation bar.
+
+Include:
+
+- Home
+- Courses
+- Results
+- Faculty
+- Scholarships
+- Test Series
+- Study Resources
+- About Us
+- Contact Us
+- Login
+- Apply Now
+
+Implement a mega menu for courses with categories for JEE, NEET, Foundation, School Academics and Other Entrance Exams.
+
+Add a top announcement bar for admissions, scholarship examinations and important updates.
+
+Include a mobile navigation drawer and a mobile-friendly admission CTA.
+
+## 5. Homepage
+
+Create a premium, conversion-focused homepage containing the following sections.
+
+### Hero section
+
+Use a visually engaging split-screen layout featuring educational imagery and confident typography.
+
+Headline:
+
+**Build Your Foundation. Achieve Your Dreams.**
+
+Supporting text:
+
+Expert mentorship, structured classroom learning and personalized academic support for JEE, NEET and Foundation aspirants.
+
+Primary CTA: Explore Courses
+
+Secondary CTA: Book Free Counselling
+
+Include a scholarship announcement and upcoming admission information.
+
+### Course categories
+
+Create interactive course cards for:
+
+- IIT-JEE
+- NEET UG
+- Foundation
+- Dropper Batches
+- School Academics
+- Other Entrance Exams
+
+Each card must contain a description, eligibility, duration, key benefits and a View Course button.
+
+### Institute achievements
+
+Create animated statistic counters for:
+
+- Students mentored
+- Qualified students
+- Experienced faculty
+- Years of academic excellence
+
+Use clearly labeled illustrative statistics in demo mode. Do not present fictional achievements as verified institute results.
+
+### Why choose NEEV
+
+Include:
+
+- Experienced faculty
+- Concept-based classroom teaching
+- Regular mock examinations
+- Personalized mentorship
+- Doubt-clearing sessions
+- Parent progress monitoring
+- Structured study material
+- Performance analytics
+
+### Scholarship promotion
+
+Create a visually prominent NEEV Talent Search Examination section with:
+
+- Scholarship information
+- Configurable examination date
+- Eligibility
+- Registration CTA
+- Scholarship calculator
+- Countdown when an examination date is configured
+
+### Results showcase
+
+Create student achievement cards with illustrative student profiles, marks, ranks and course categories.
+
+Include filters for JEE, NEET, Foundation and academic years.
+
+Clearly label demonstration results.
+
+### Faculty showcase
+
+Create professional faculty cards with:
+
+- Profile photo
+- Name
+- Subject
+- Qualifications
+- Teaching experience
+- Specialization
+- View Profile button
+
+Use fictional demonstration profiles.
+
+### Learning methodology
+
+Display a visual learning journey:
+
+Assessment → Concept Learning → Practice → Testing → Analysis → Improvement
+
+### Testimonials
+
+Create an interactive testimonial carousel with clearly labeled sample student and parent testimonials.
+
+### Campus section
+
+Include a campus gallery with representative classroom, library, reception and counselling imagery.
+
+### Counselling section
+
+Create a lead generation form containing:
+
+- Student name
+- Parent name
+- Mobile number
+- Email
+- Current class
+- Interested course
+- Preferred counselling time
+- Message
+
+Validate inputs and store successful submissions in the admin admission enquiry dashboard.
+
+### Footer
+
+Include institute information, contact details, course links, quick links, policies, social media placeholders, office hours and copyright information.
+
+Add a floating WhatsApp enquiry button and mobile click-to-call functionality.
+
+## 6. Public website pages
+
+Create separate, fully designed routes for all pages below.
+
+### Courses listing
+
+Include:
+
+- Search
+- Category filters
+- Class filters
+- Target examination
+- Course duration
+- Batch type
+- Sorting
+- Course comparison
+- Grid and list layouts
+
+### Individual course detail pages
+
+Create dynamic course pages containing:
+
+- Course overview
+- Eligibility
+- Target examination
+- Batch schedule
+- Duration
+- Subjects
+- Curriculum
+- Faculty
+- Study material
+- Examination frequency
+- Fee structure
+- Installment options
+- FAQs
+- Download brochure
+- Apply Now
+- Book Counselling
+
+Create distinct content for JEE, NEET, Foundation and Dropper programs.
+
+### Results page
+
+Include year filters, examination filters, achievement cards, performance highlights and a results gallery.
+
+### Faculty page
+
+Include department filters, faculty profiles, qualifications and detailed profile pages.
+
+### Scholarship page
+
+Include scholarship information, eligibility, examination pattern, syllabus, registration, sample papers, admit card interface and scholarship result interface.
+
+### Test series page
+
+Include available test series, examination pattern, upcoming tests, sample tests, test details and registration.
+
+### Study resources page
+
+Include:
+
+- Sample notes
+- Previous-year question papers
+- Formula sheets
+- Practice questions
+- Sample mock tests
+- Syllabus
+- Study tips
+- Downloadable demonstration resources
+
+### About Us page
+
+Include institute introduction, mission, vision, teaching philosophy, leadership placeholders and academic methodology.
+
+### Contact Us page
+
+Include address, phone numbers, operating hours, contact form, counselling form and map integration.
+
+### Additional pages
+
+- Admission application
+- Admission status tracking
+- Frequently asked questions
+- Announcements
+- Blog listing
+- Blog details
+- Privacy policy
+- Terms and conditions
+- Refund policy
+- 404 page
+
+All policies must be clearly marked as drafts pending institute approval.
+
+## 7. Authentication and demo access
+
+Build a professional authentication experience.
+
+Include:
+
+- Login
+- Forgot password
+- Reset password
+- Student registration
+- Parent account activation
+- Password visibility toggle
+- Remember me
+- Form validation
+
+Implement role-based routing for:
+
+1. Super Admin
+2. Institute Admin
+3. Student
+4. Parent
+5. Faculty
+6. Accountant
+7. Admission Counsellor
+
+Create a prominent **Explore Demo** page with individual demo login cards for every role.
+
+Each card should provide one-click demo access without requiring manual credentials.
+
+Show a visible Demo Mode indicator.
+
+Implement role-specific navigation and prevent accidental access to unrelated role pages within the demo.
+
+Make it clear in the code that client-side demo authentication is not production-grade security.
+
+## 8. Student portal
+
+Create an advanced student dashboard with a collapsible sidebar, top navigation, profile menu, notification centre and global search.
+
+### Dashboard overview
+
+Display:
+
+- Personalized welcome message
+- Student profile
+- Current batch
+- Attendance percentage
+- Upcoming classes
+- Pending assignments
+- Upcoming tests
+- Latest examination score
+- Current batch rank
+- Fee status
+- Academic progress chart
+- Recent announcements
+- Quick actions
+
+### My courses
+
+Display enrolled courses, subject modules, syllabus completion and learning progress.
+
+### Timetable
+
+Include daily, weekly and monthly calendar views.
+
+Show classroom number, faculty, subject, class timing and cancelled or rescheduled classes.
+
+### Attendance
+
+Include:
+
+- Monthly attendance calendar
+- Present, absent and late records
+- Subject-wise attendance
+- Attendance percentage
+- Monthly trend chart
+
+### Learning resources
+
+Provide categorized access to:
+
+- Lecture recordings
+- Class notes
+- DPPs
+- Worksheets
+- Study modules
+- Revision material
+- Previous-year questions
+
+Add search, filters, bookmarks and download actions for available sample resources.
+
+### Assignments
+
+Include pending, submitted, evaluated and overdue assignments.
+
+Implement assignment submission, file selection, submission confirmation and teacher feedback using demonstration data.
+
+### Online examinations
+
+Build a genuinely interactive examination interface containing:
+
+- Examination instructions
+- Countdown timer
+- Question navigation palette
+- Single-correct MCQs
+- Multiple-correct MCQs
+- Numerical-answer questions
+- Mark for review
+- Save and next
+- Clear response
+- Previous question
+- Automatic answer persistence
+- Section navigation
+- Configurable marking scheme
+- Negative marking
+- Submit confirmation
+- Automatic submission when time expires
+
+Create at least one functional sample JEE or NEET mock test.
+
+### Examination results
+
+After test submission, calculate:
+
+- Total marks
+- Correct answers
+- Incorrect answers
+- Unattempted questions
+- Accuracy
+- Subject-wise marks
+- Time spent
+- Question-wise solutions
+
+Show illustrative rank and percentile comparisons, clearly distinguishing them from actual calculated scores.
+
+### Performance analytics
+
+Create advanced charts for:
+
+- Marks over time
+- Subject-wise performance
+- Accuracy trends
+- Chapter-wise strengths and weaknesses
+- Attendance correlation
+- Target versus achieved score
+
+### Doubt support
+
+Allow students to submit doubts, select subjects, attach images, track status and view faculty responses.
+
+### Fee section
+
+Display:
+
+- Total course fee
+- Paid amount
+- Outstanding amount
+- Upcoming installments
+- Payment history
+- Downloadable sample receipts
+
+Implement a simulated payment checkout.
+
+### Additional student pages
+
+- Notifications
+- Academic calendar
+- ID card
+- Profile
+- Settings
+- Help and support
+
+## 9. Parent portal
+
+Create a separate parent-focused dashboard.
+
+Allow switching between linked children.
+
+Include:
+
+- Child academic overview
+- Attendance reports
+- Examination results
+- Subject-wise performance
+- Rank and progress trends
+- Upcoming examinations
+- Pending assignments
+- Fee installments
+- Payment history
+- Simulated online fee payments
+- Parent-teacher meeting scheduling
+- Teacher feedback
+- Institute announcements
+- Absence notifications
+- Counselling requests
+
+Include easy-to-understand charts and a downloadable sample monthly academic report.
+
+Keep the interface simpler than the student dashboard.
+
+## 10. Faculty portal
+
+Create a complete teacher workspace.
+
+Include:
+
+- Faculty dashboard
+- Assigned batches
+- Today's timetable
+- Student lists
+- Classroom attendance
+- Study material uploads
+- Assignment creation
+- Assignment evaluation
+- Question bank
+- Examination creation
+- Marks entry
+- Student performance analysis
+- Doubt management
+- Announcements
+- Leave applications
+- Profile and settings
+
+### Attendance management
+
+Allow faculty to select a batch and date, view enrolled students and mark students as present, absent or late.
+
+Include Mark All Present and individual overrides.
+
+Save attendance and reflect changes in the student, parent and admin portals.
+
+### Examination builder
+
+Allow faculty to create examinations with:
+
+- Title
+- Subject
+- Batch
+- Duration
+- Scheduled date
+- Total marks
+- Negative marking
+- Question selection
+- Question types
+- Answer keys
+- Solutions
+- Draft and published status
+
+### Student analytics
+
+Allow teachers to identify academically struggling students, low-attendance students and high-performing students using filters and charts.
+
+## 11. Admin portal
+
+Create a comprehensive institute ERP dashboard.
+
+Use a professional SaaS-style interface with grouped sidebar navigation.
+
+### Executive dashboard
+
+Display:
+
+- Total active students
+- Total faculty
+- Active batches
+- New admissions
+- Monthly fee collections
+- Outstanding fees
+- Admission conversion rate
+- Average attendance
+- Examination participation
+- Recent activities
+
+Include interactive charts for revenue, enrollment, attendance, course distribution and admission trends.
+
+### Student management
+
+Implement:
+
+- Add student
+- Edit student
+- View student profile
+- Student search
+- Advanced filters
+- Batch assignment
+- Enrollment status
+- Parent linking
+- Academic history
+- Fee history
+- Student ID generation
+- CSV import and export
+- Archive student
+
+### Faculty management
+
+Include faculty profiles, subjects, assigned batches, schedules, attendance, employment status and leave management.
+
+### Course management
+
+Allow admins to create, edit, publish, unpublish and archive courses.
+
+Include course descriptions, eligibility, fees, subjects, duration, curriculum and public visibility.
+
+### Batch management
+
+Include:
+
+- Batch name
+- Course
+- Academic session
+- Batch capacity
+- Assigned faculty
+- Classroom
+- Schedule
+- Enrolled students
+- Batch status
+
+### Timetable management
+
+Create an interactive timetable builder with classroom, faculty and batch scheduling.
+
+Detect scheduling conflicts.
+
+### Examination management
+
+Include:
+
+- Examination creation
+- Question bank
+- Examination scheduling
+- Online and offline examination types
+- Marks import
+- Result publication
+- Rank calculation
+- Performance reports
+
+### Fee management
+
+Include:
+
+- Fee structures
+- Installment plans
+- Discounts
+- Scholarships
+- Fee collection
+- Outstanding payments
+- Payment verification
+- Receipt generation
+- Financial reports
+- Refund records
+
+### Admission CRM
+
+Create a professional admission enquiry pipeline with Kanban and table views.
+
+Pipeline stages:
+
+New Enquiry → Contacted → Counselling Scheduled → Interested → Application Submitted → Enrolled → Closed
+
+Include lead assignment, follow-up dates, call notes, lead sources, conversion tracking and counsellor performance.
+
+### Scholarship management
+
+Include examination creation, registration management, admit card generation, marks entry, scholarship calculation and result publication.
+
+### Website CMS
+
+Allow administrators to manage:
+
+- Homepage banners
+- Announcements
+- Courses
+- Faculty profiles
+- Results
+- Testimonials
+- Blog posts
+- Gallery
+- Contact details
+- Admission notices
+- FAQs
+
+Demonstrate changes in the public website when CMS content is edited.
+
+### Additional admin modules
+
+- Notification management
+- Document management
+- Academic calendar
+- Classroom management
+- Reports and analytics
+- User roles and permissions
+- Audit logs
+- Institute settings
+- Branding settings
+- Data export
+- Backup configuration interface
+
+## 12. Accountant portal
+
+Create a dedicated finance dashboard with restricted access.
+
+Include:
+
+- Daily collections
+- Monthly revenue
+- Outstanding fees
+- Installment schedules
+- Cash payment entry
+- UPI payment entry
+- Bank transfer entry
+- Payment verification
+- Student fee ledger
+- Discounts
+- Refund records
+- Receipt generation
+- Collection reports
+- CSV exports
+
+Implement realistic sample payment transactions and financial reports.
+
+Do not process actual payments in demo mode.
+
+## 13. Admission counsellor portal
+
+Create a dedicated admission CRM workspace.
+
+Include:
+
+- Assigned enquiries
+- New leads
+- Follow-up reminders
+- Counselling appointments
+- Lead status updates
+- Student application forms
+- Admission conversion dashboard
+- Course recommendations
+- Lead notes
+- Communication history
+- Upcoming follow-ups
+- Daily activity reports
+
+Ensure public website enquiries appear in this portal.
+
+## 14. Super Admin portal
+
+Create a system-level administration interface.
+
+Include:
+
+- System overview
+- User management
+- Role permissions
+- Institute configuration
+- Module configuration
+- Storage usage
+- System activity logs
+- Security settings
+- Integration settings
+- Feature toggles
+
+Keep the initial application single-institute focused, but structure the database so future branches or additional institutes can be supported without rebuilding the entire system.
+
+## 15. Database architecture
+
+Prepare a Supabase-compatible PostgreSQL schema containing at least these tables:
+
+- institutes
+- branches
+- profiles
+- roles
+- user_roles
+- students
+- parents
+- student_parent_links
+- faculty
+- courses
+- subjects
+- chapters
+- batches
+- enrollments
+- classrooms
+- timetables
+- attendance
+- assignments
+- assignment_submissions
+- study_materials
+- lectures
+- examinations
+- exam_sections
+- questions
+- question_options
+- exam_questions
+- exam_attempts
+- exam_answers
+- results
+- fee_structures
+- fee_installments
+- payments
+- receipts
+- scholarships
+- scholarship_applications
+- admission_enquiries
+- admission_applications
+- counselling_appointments
+- follow_ups
+- doubts
+- doubt_responses
+- announcements
+- notifications
+- testimonials
+- blog_posts
+- website_content
+- documents
+- audit_logs
+- settings
+
+Use UUID primary keys, appropriate foreign keys, timestamps, indexes, constraints and status fields.
+
+Provide SQL migration files and seed data separately.
+
+Design Row Level Security policies so:
+
+- Students access only their own academic and financial records.
+- Parents access only their linked children's records.
+- Faculty access only assigned batches and relevant academic information.
+- Accountants access permitted financial records.
+- Counsellors access authorized admission enquiries.
+- Admins access their institute's authorized records.
+- Public users access only published website content.
+
+Never rely exclusively on frontend role checks for production authorization.
+
+## 16. Realistic demonstration data
+
+Generate consistent fictional data for:
+
+- 120 students
+- 80 parent accounts
+- 12 faculty members
+- 10 courses
+- 15 batches
+- 8 subjects
+- 30 examinations
+- 50 assignments
+- 100 payment transactions
+- 40 admission enquiries
+- 20 announcements
+- 6 months of attendance and performance records
+
+Use realistic Indian names, INR currency formatting, Indian academic sessions and DD/MM/YYYY date formatting.
+
+Do not use actual student identities or invent verified claims about the institute.
+
+Ensure records are relationally consistent across all portals.
+
+## 17. Functional cross-portal workflows
+
+The following workflows must actually work in the demo:
+
+1. A visitor submits a counselling enquiry, and it appears in the admission CRM.
+2. A counsellor updates the enquiry status and schedules a follow-up.
+3. An administrator creates a student and assigns a batch.
+4. A teacher marks attendance, and the student and parent dashboards update.
+5. A teacher publishes an assignment, and students can view and submit it.
+6. A student completes a mock examination and receives a calculated result.
+7. A parent makes a simulated fee payment, and the outstanding balance updates.
+8. An accountant records a manual payment and generates a receipt.
+9. An administrator publishes an announcement, and relevant users receive it.
+10. An administrator edits a course, and the public course page updates.
+
+Persist demonstration changes across page refreshes using a centralized data store and localStorage.
+
+Provide a Reset Demo Data option.
+
+## 18. Payment integration
+
+Prepare the architecture for Razorpay integration.
+
+Support:
+
+- Course admission payments
+- Installment payments
+- Scholarship registration fees
+- Online test series payments
+- Payment receipts
+- Payment status tracking
+
+In demonstration mode, use a clearly labeled simulated checkout with success, pending and failure states.
+
+For production, document server-side order creation, signature verification, webhook validation and idempotent transaction handling.
+
+Never collect real card details in the demo.
+
+## 19. AI-powered academic features
+
+Create an optional AI Academic Assistant module with:
+
+- Subject doubt support
+- Study plan generation
+- Revision recommendations
+- Weak chapter identification
+- Personalized practice suggestions
+- Examination preparation guidance
+
+Provide an interactive mock assistant in demo mode.
+
+Prepare an optional Gemini API integration through a secure server-side endpoint.
+
+Do not require a paid AI API to run the demonstration.
+
+## 20. Advanced UI functionality
+
+Implement:
+
+- Global search
+- Command palette
+- Notification centre
+- User profile dropdown
+- Breadcrumbs
+- Collapsible sidebar
+- Responsive data tables
+- Pagination
+- Advanced filters
+- Date-range selection
+- Sorting
+- Confirmation dialogs
+- Modal forms
+- Slide-over detail panels
+- Calendar views
+- Kanban boards
+- Interactive charts
+- CSV export
+- Printable reports
+- Printable fee receipts
+- Keyboard navigation
+- Loading skeletons
+- Error boundaries
+- Empty states
+- Toast messages
+
+Every visible button must perform a meaningful action or be explicitly marked as an unavailable production integration.
+
+Do not create decorative buttons that do nothing.
+
+## 21. Mobile responsiveness
+
+Ensure the public website and all portals work correctly on:
+
+- Desktop
+- Laptop
+- Tablet
+- Android smartphones
+- iPhones
+
+Create mobile-friendly dashboard navigation, touch-friendly controls, responsive charts and horizontally scrollable tables where necessary.
+
+Optimize the student examination interface for mobile devices.
+
+## 22. SEO and performance
+
+Implement:
+
+- Page-specific titles and descriptions
+- Open Graph metadata
+- Semantic HTML
+- Sitemap
+- Robots.txt
+- Educational organization structured data
+- Local SEO for Sonipat, Haryana
+- Lazy-loaded images
+- Route-level code splitting
+- Optimized assets
+- Accessible color contrast
+- Fast initial page loading
+
+Use appropriate keywords naturally, including JEE coaching in Sonipat, NEET coaching in Sonipat and Foundation coaching in Sonipat.
+
+Do not make unsupported claims such as being the number-one coaching institute.
+
+## 23. Security and privacy
+
+Prepare the production architecture for:
+
+- Supabase Auth
+- Role-based access control
+- Row Level Security
+- Server-side validation
+- Secure file uploads
+- Rate limiting
+- Audit logging
+- Secure session management
+- Payment webhook verification
+- Student data privacy
+- Parental consent where applicable
+- Restricted access to academic records
+
+Do not expose student phone numbers, payment information or private academic records on public pages.
+
+Use fictional data exclusively for the demonstration.
+
+## 24. Project organization
+
+Use a clean, scalable folder structure:
+
+src/
+- components/
+- layouts/
+- pages/
+- portals/
+- features/
+- hooks/
+- services/
+- stores/
+- contexts/
+- types/
+- utils/
+- data/
+- assets/
+- lib/
+
+supabase/
+- migrations/
+- seed.sql
+- functions/
+
+Include reusable components rather than duplicating code.
+
+Separate authentication, business logic, database services and presentation components.
+
+## 25. Client presentation mode
+
+Create a dedicated interactive platform tour accessible through the Explore Demo button.
+
+Display seven portal cards with their purpose and a one-click login.
+
+Include a guided tour explaining:
+
+- Public admission website
+- Student learning experience
+- Parent monitoring
+- Faculty management
+- Institute administration
+- Fee collection
+- Admission CRM
+
+Add a role switcher that is available exclusively in demo mode.
+
+Make it easy to demonstrate the entire platform during a client meeting.
+
+## 26. Final deliverables
+
+Generate:
+
+- Complete working React application
+- All public website pages
+- Seven role-based portals
+- Functional demonstration workflows
+- Responsive UI
+- Mock data service
+- LocalStorage persistence
+- Supabase-ready database schema
+- SQL migration files
+- Environment variable example file
+- README documentation
+- Cloudflare Pages deployment instructions
+- Supabase integration instructions
+- Razorpay integration instructions
+- Production readiness checklist
+
+## 27. Mandatory implementation instructions
+
+Do not respond with only a project plan, explanation, wireframe or design description.
+
+Generate the actual working application.
+
+Do not stop after creating the homepage.
+
+Implement all routes and portal layouts.
+
+Prioritize complete functionality, visual consistency and reliable demonstration workflows.
+
+Do not leave broken navigation links, undefined imports, empty pages or non-functional primary buttons.
+
+Use reusable components and centralized demonstration data.
+
+If external services are unavailable, use clearly labeled functional mock implementations.
+
+Ensure the application starts successfully without external API credentials.
+
+Run the available build and type checks. Fix errors before considering the project complete.
+
+Build the application in logical stages:
+
+1. Project foundation and design system
+2. Public website
+3. Authentication and demo access
+4. Student and parent portals
+5. Faculty portal
+6. Admin and financial portals
+7. Admission CRM
+8. Functional cross-portal workflows
+9. Database architecture
+10. Responsive testing and final polish
+
+The final result should feel like a premium, original EdTech platform that NEEV The Foundation could adopt as its official digital infrastructure.
+
+Start building the complete application now.
