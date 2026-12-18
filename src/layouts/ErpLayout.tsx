@@ -295,7 +295,7 @@ export const ErpLayout: React.FC<ErpLayoutProps> = ({
   );
 
   return (
-    <div className="min-h-screen flex bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100">
+    <div className="min-h-screen flex bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 overflow-x-clip w-full max-w-full">
       {/* Desktop Sidebar */}
       <aside
         className={`hidden lg:flex flex-col bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 transition-all duration-200 shrink-0 no-print ${
@@ -323,23 +323,23 @@ export const ErpLayout: React.FC<ErpLayoutProps> = ({
       )}
 
       {/* Main Column */}
-      <div className="flex-1 flex flex-col min-w-0">
+      <div className="flex-1 flex flex-col min-w-0 max-w-full">
         {/* Global Enterprise Header */}
-        <header className="min-h-16 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-3 sticky top-0 z-30 no-print">
-          <div className="flex items-center gap-3 min-w-0">
+        <header className="min-h-16 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-3 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 sm:gap-3 sticky top-0 z-30 no-print">
+          <div className="flex items-center gap-2 sm:gap-3 min-w-0">
             <button
               onClick={() => setMobileDrawerOpen(true)}
-              className="lg:hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+              className="lg:hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 shrink-0"
               aria-label="Open ERP menu"
             >
               <Menu className="w-5 h-5" />
             </button>
 
             <div className="min-w-0">
-              <div className="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
+              <div className="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400 min-w-0">
                 <span className="truncate hidden sm:inline">{activeModMeta.group}</span>
                 <span className="hidden sm:inline">/</span>
-                <span className="font-semibold text-[#0B1739] dark:text-white truncate">
+                <span className="font-semibold text-[#0B1739] dark:text-white truncate max-w-[160px] sm:max-w-none">
                   {activeModMeta.label}
                 </span>
               </div>
@@ -347,14 +347,14 @@ export const ErpLayout: React.FC<ErpLayoutProps> = ({
           </div>
 
           {/* Context Selectors: Branch, Session, Financial Year */}
-          <div className="flex flex-wrap items-center gap-2">
-            <div className="flex items-center gap-1.5">
+          <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 max-w-full">
+            <div className="flex items-center gap-1.5 min-w-0">
               <Building2 className="w-3.5 h-3.5 text-slate-400 hidden xl:block" />
               <select
                 aria-label="Select Branch"
                 value={branchId}
                 onChange={(e) => onChangeBranchId(e.target.value)}
-                className="h-8 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 text-xs font-medium text-slate-700 dark:text-slate-200 focus:outline-none focus:border-[#2563EB]"
+                className="h-8 px-2 sm:px-2.5 max-w-[140px] sm:max-w-none truncate rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 text-xs font-medium text-slate-700 dark:text-slate-200 focus:outline-none focus:border-[#2563EB]"
               >
                 <option value="all">All Branches ({db.branches.length})</option>
                 {db.branches.map((br) => (
@@ -409,7 +409,8 @@ export const ErpLayout: React.FC<ErpLayoutProps> = ({
             {db.settings.featureToggles.aiAssistantEnabled && (
               <button
                 onClick={onOpenAI}
-                className="inline-flex items-center gap-1.5 h-8 px-2.5 rounded-lg bg-[#2563EB]/10 text-[#2563EB] dark:text-blue-400 text-xs font-semibold hover:bg-[#2563EB]/20 transition-colors"
+                aria-label="AI Copilot"
+                className="inline-flex items-center gap-1.5 h-8 px-2 sm:px-2.5 rounded-lg bg-[#2563EB]/10 text-[#2563EB] dark:text-blue-400 text-xs font-semibold hover:bg-[#2563EB]/20 transition-colors"
               >
                 <Bot className="w-3.5 h-3.5" />
                 <span className="hidden xl:inline">AI Copilot</span>
@@ -426,13 +427,14 @@ export const ErpLayout: React.FC<ErpLayoutProps> = ({
                     setTaskOpen(false);
                     setProfileOpen(false);
                   }}
-                  className="inline-flex items-center gap-1.5 h-8 px-2.5 rounded-lg border border-amber-300 dark:border-amber-700/70 bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 text-xs font-semibold whitespace-nowrap"
+                  aria-label="Switch Demo Role"
+                  className="inline-flex items-center gap-1.5 h-8 px-2 sm:px-2.5 rounded-lg border border-amber-300 dark:border-amber-700/70 bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 text-xs font-semibold whitespace-nowrap"
                 >
                   <UserCheck className="w-3.5 h-3.5" />
                   <span className="hidden md:inline">{user.roleLabel}</span>
                 </button>
                 {roleSwitcherOpen && (
-                  <div className="absolute right-0 top-full mt-2 w-72 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl shadow-xl p-2 z-50 max-h-[75vh] overflow-y-auto">
+                  <div className="fixed left-4 right-4 top-24 sm:absolute sm:left-auto sm:right-0 sm:top-full sm:mt-2 sm:w-72 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl shadow-xl p-2 z-50 max-h-[75vh] overflow-y-auto">
                     <p className="px-2.5 py-1 text-[10px] font-bold tracking-wider uppercase text-slate-400">
                       Switch Demo Account ({DEMO_ACCOUNTS.length})
                     </p>
@@ -499,7 +501,7 @@ export const ErpLayout: React.FC<ErpLayoutProps> = ({
                 )}
               </button>
               {taskOpen && (
-                <div className="absolute right-0 top-full mt-2 w-80 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl shadow-xl p-3 z-50">
+                <div className="fixed left-4 right-4 top-24 sm:absolute sm:left-auto sm:right-0 sm:top-full sm:mt-2 sm:w-80 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl shadow-xl p-3 z-50">
                   <div className="flex items-center justify-between pb-2 border-b border-slate-100 dark:border-slate-800">
                     <span className="text-xs font-bold text-slate-900 dark:text-white">Task Centre</span>
                     <span className="text-[11px] font-mono-num text-slate-500">{pendingTasks.length} open</span>
@@ -569,7 +571,7 @@ export const ErpLayout: React.FC<ErpLayoutProps> = ({
                 )}
               </button>
               {notifOpen && (
-                <div className="absolute right-0 top-full mt-2 w-80 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl shadow-xl p-3 z-50">
+                <div className="fixed left-4 right-4 top-24 sm:absolute sm:left-auto sm:right-0 sm:top-full sm:mt-2 sm:w-80 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl shadow-xl p-3 z-50">
                   <div className="flex items-center justify-between pb-2 border-b border-slate-100 dark:border-slate-800">
                     <span className="text-xs font-bold text-slate-900 dark:text-white">Notification Centre</span>
                     <span className="text-[11px] font-mono-num text-slate-500">{unreadCount} unread</span>
@@ -669,7 +671,7 @@ export const ErpLayout: React.FC<ErpLayoutProps> = ({
         </header>
 
         {/* Main Workspace Canvas */}
-        <main className="flex-1 p-4 sm:p-6 max-w-[1480px] w-full mx-auto">{children}</main>
+        <main className="flex-1 p-3 sm:p-6 max-w-[1480px] w-full mx-auto min-w-0 overflow-x-hidden">{children}</main>
       </div>
     </div>
   );

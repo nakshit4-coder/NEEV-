@@ -7,7 +7,7 @@ export const PortalPageHeader: React.FC<{
   subtitle?: string;
   actions?: React.ReactNode;
 }> = ({ kicker, title, subtitle, actions }) => (
-  <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b border-slate-200 dark:border-slate-800">
+  <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b border-slate-200 dark:border-slate-800 min-w-0 max-w-full">
     <div className="min-w-0">
       {kicker && (
         <p className="text-xs font-semibold text-[#2563EB] dark:text-blue-400 mb-1">{kicker}</p>
@@ -45,7 +45,7 @@ export const PortalStatCard: React.FC<{
   return (
     <div
       className={cn(
-        'rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-4 sm:p-5 flex flex-col justify-between',
+        'rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-4 sm:p-5 flex flex-col justify-between min-w-0 max-w-full',
         className
       )}
     >
@@ -74,7 +74,7 @@ export const PortalCard: React.FC<{
 }> = ({ title, subtitle, rightSlot, children, className }) => (
   <section
     className={cn(
-      'rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-5 sm:p-6',
+      'rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-4 sm:p-6 min-w-0 max-w-full',
       className
     )}
   >

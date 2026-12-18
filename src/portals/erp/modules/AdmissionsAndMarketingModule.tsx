@@ -372,7 +372,7 @@ export const AdmissionsAndMarketingModule: React.FC<Props> = ({ mode, branchId, 
 
       {/* Filters */}
       <div className="flex flex-wrap items-center gap-3">
-        <div className="relative flex-1 min-w-[220px] max-w-sm">
+        <div className="relative w-full sm:w-auto sm:flex-1 sm:min-w-[220px] max-w-sm">
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
           <input
             value={search}

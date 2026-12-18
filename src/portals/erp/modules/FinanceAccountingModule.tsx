@@ -286,7 +286,7 @@ export const FinanceAccountingModule: React.FC<ErpModuleProps> = ({
             </PortalCard>
 
             <PortalCard title="Student Invoices & Receivables Ageing" className="lg:col-span-8">
-              <div className="grid grid-cols-4 gap-3 mb-4 text-xs">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-4 text-xs">
                 <div className="p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800">
                   <span className="text-slate-400 block">Not Yet Due</span>
                   <span className="font-mono-num font-bold">{formatINR(ageing.current)}</span>

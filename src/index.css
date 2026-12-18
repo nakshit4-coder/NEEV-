@@ -9,11 +9,20 @@
     --neev-bg: #F8FAFC;
   }
 
+  html, body, #root {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
   html {
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+
+  .grid > * {
+    min-width: 0;
   }
 
   h1, h2, h3, h4, .font-display {

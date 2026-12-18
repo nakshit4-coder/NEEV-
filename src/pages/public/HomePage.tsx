@@ -403,47 +403,47 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Primary CTA Cluster */}
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
               <Link
                 to="/courses"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#0B1739] hover:bg-[#162961] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 rounded-xl bg-[#0B1739] hover:bg-[#162961] text-white text-sm font-semibold transition-colors"
               >
                 Explore All Programs
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <a
                 href="#counselling-section"
-                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-[#0B1739] text-sm font-semibold transition-colors whitespace-nowrap"
+                className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-3.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-[#0B1739] text-sm font-semibold transition-colors"
               >
                 Book Free Counselling
               </a>
               <Link
                 to="/explore-demo"
-                className="inline-flex items-center gap-1.5 px-4 py-3.5 rounded-xl bg-amber-50 border border-amber-200 text-[#0B1739] text-sm font-semibold hover:bg-amber-100 transition-colors whitespace-nowrap"
+                className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 px-4 py-3.5 rounded-xl bg-amber-50 border border-amber-200 text-[#0B1739] text-sm font-semibold hover:bg-amber-100 transition-colors"
               >
-                <Sparkles className="w-4 h-4 text-amber-600" />
-                Explore 7-Portal Demo
+                <Sparkles className="w-4 h-4 text-amber-600 shrink-0" />
+                <span>Explore 7-Portal Demo</span>
               </Link>
             </div>
           </motion.div>
 
           {/* Right Classroom Photography Column (full height match) */}
           <div className="lg:col-span-5 flex flex-col">
-            <div className="relative flex-1 rounded-2xl overflow-hidden border border-slate-200 min-h-[340px]">
+            <div className="relative flex-1 rounded-2xl overflow-hidden border border-slate-200 min-h-[300px] sm:min-h-[340px]">
               <SafeImage
                 src={CAMPUS_IMAGES.heroClassroom}
                 alt="NEEV The Foundation classroom lecture in Sonipat"
                 className="w-full h-full object-cover"
                 fallbackTitle="NEEV Smart Classroom"
               />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0B1739] via-[#0B1739]/70 to-transparent p-6 text-white">
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0B1739] via-[#0B1739]/70 to-transparent p-5 sm:p-6 text-white">
                 <p className="text-[11px] font-bold uppercase tracking-wider text-[#F5B942]">
                   Classroom Excellence + Digital LMS
                 </p>
                 <p className="text-sm font-semibold mt-1 leading-snug">
                   Small-batch mentoring in Sector-14, Sonipat paired with live student, parent & CBT exam portals.
                 </p>
-                <div className="mt-3 pt-3 border-t border-white/15 flex items-center justify-between text-xs text-slate-200">
+                <div className="mt-3 pt-3 border-t border-white/15 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-200">
                   <span>NEEV-TSE: {formatDateIN(db.scholarshipConfig.examDate)}</span>
                   <span className="font-mono-num font-bold text-[#F5B942]">+91 83548 57000</span>
                 </div>
@@ -499,13 +499,13 @@ export const HomePage: React.FC = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <div className="flex items-center p-1 rounded-xl bg-white border border-slate-200 text-xs font-semibold">
+            <div className="flex flex-wrap items-center p-1 rounded-xl bg-white border border-slate-200 text-xs font-semibold max-w-full">
               {(['All', 'Competitive', 'Foundation & Boards'] as const).map((tab) => (
                 <button
                   key={tab}
                   type="button"
                   onClick={() => setProgramFilter(tab)}
-                  className={`px-3 py-1.5 rounded-lg transition-colors ${
+                  className={`px-2.5 sm:px-3 py-1.5 rounded-lg transition-colors ${
                     programFilter === tab
                       ? 'bg-[#0B1739] text-white'
                       : 'text-slate-600 hover:text-[#0B1739]'
@@ -833,13 +833,13 @@ export const HomePage: React.FC = () => {
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-2">
-                <div className="flex items-center gap-1 p-1 bg-slate-100 rounded-lg">
+                <div className="flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg max-w-full">
                   {(['All', 'IIT-JEE', 'NEET UG', 'Foundation'] as const).map((tab) => (
                     <button
                       key={tab}
                       type="button"
                       onClick={() => setResultFilter(tab)}
-                      className={`px-3 py-1.5 rounded-md text-xs font-semibold transition-colors ${
+                      className={`px-2.5 sm:px-3 py-1.5 rounded-md text-xs font-semibold transition-colors ${
                         resultFilter === tab ? 'bg-white text-[#0B1739] shadow-xs' : 'text-slate-600'
                       }`}
                     >

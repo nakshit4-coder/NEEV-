@@ -10,10 +10,10 @@ interface BrandMarkProps {
 export const BrandMark: React.FC<BrandMarkProps> = ({ variant = 'dark', size = 'md', showTagline = false }) => {
   const isLightText = variant === 'light';
   return (
-    <span className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 select-none">
+    <span className="inline-flex items-center gap-2 sm:gap-2.5 min-w-0 select-none">
       <svg
-        width={size === 'sm' ? 28 : 34}
-        height={size === 'sm' ? 28 : 34}
+        width={size === 'sm' ? 28 : 32}
+        height={size === 'sm' ? 28 : 32}
         viewBox="0 0 36 36"
         fill="none"
         aria-hidden="true"
@@ -31,18 +31,21 @@ export const BrandMark: React.FC<BrandMarkProps> = ({ variant = 'dark', size = '
         />
         <rect x="9" y="27.5" width="18" height="2.2" rx="1.1" fill="#F5B942" />
       </svg>
-      <span className="flex flex-col leading-none">
+      <span className="flex flex-col leading-none min-w-0">
         <span
           className={cn(
-            'font-display font-extrabold tracking-tight',
-            size === 'sm' ? 'text-base' : 'text-lg',
+            'font-display font-extrabold tracking-tight truncate',
+            size === 'sm' ? 'text-sm sm:text-base' : 'text-base sm:text-lg',
             isLightText ? 'text-white' : 'text-[#0B1739] dark:text-white'
           )}
         >
-          NEEV <span className="font-semibold opacity-85">The Foundation</span>
+          NEEV{' '}
+          <span className={cn('font-semibold opacity-85', showTagline ? 'inline' : 'hidden sm:inline')}>
+            The Foundation
+          </span>
         </span>
         {showTagline && (
-          <span className={cn('text-[11px] font-medium mt-0.5', isLightText ? 'text-slate-300' : 'text-slate-500 dark:text-slate-400')}>
+          <span className={cn('text-[11px] font-medium mt-0.5 truncate', isLightText ? 'text-slate-300' : 'text-slate-500 dark:text-slate-400')}>
             Strong Foundations. Extraordinary Futures.
           </span>
         )}

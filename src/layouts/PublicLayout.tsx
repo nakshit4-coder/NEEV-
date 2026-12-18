@@ -52,7 +52,7 @@ export const PublicLayout: React.FC<Props> = ({ onOpenSearch }) => {
     }`;
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F8FAFC] text-slate-900">
+    <div className="min-h-screen flex flex-col bg-[#F8FAFC] text-slate-900 overflow-x-clip w-full max-w-full">
       {/* Top Announcement Bar */}
       {bannerVisible && (
         <div className="bg-[#0B1739] text-white text-xs py-2 px-4 border-b border-slate-800/80 no-print">
@@ -85,8 +85,8 @@ export const PublicLayout: React.FC<Props> = ({ onOpenSearch }) => {
 
       {/* Sticky Main Header (3-Zone Architectural Bar) */}
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 no-print">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-          <Link to="/" className="shrink-0" onClick={() => setMobileMenuOpen(false)}>
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2 sm:gap-4">
+          <Link to="/" className="min-w-0 shrink" onClick={() => setMobileMenuOpen(false)}>
             <BrandMark variant="dark" size="md" />
           </Link>
 
@@ -255,9 +255,10 @@ export const PublicLayout: React.FC<Props> = ({ onOpenSearch }) => {
             {user ? (
               <Link
                 to={ROLE_HOME_ROUTE[user.role]}
-                className="px-3.5 py-2 rounded-lg bg-[#2563EB] text-white text-xs font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap shrink-0"
+                className="px-3 sm:px-3.5 py-2 rounded-lg bg-[#2563EB] text-white text-xs font-semibold hover:bg-blue-700 transition-colors whitespace-nowrap shrink-0 max-w-[140px] sm:max-w-none truncate"
               >
-                Open {user.roleLabel} Portal
+                <span className="sm:hidden">Open Portal</span>
+                <span className="hidden sm:inline">Open {user.roleLabel} Portal</span>
               </Link>
             ) : (
               <>
@@ -333,7 +334,7 @@ export const PublicLayout: React.FC<Props> = ({ onOpenSearch }) => {
       </header>
 
       {/* Main Content */}
-      <main className="flex-1">
+      <main className="flex-1 min-w-0 w-full">
         <Outlet />
       </main>
 

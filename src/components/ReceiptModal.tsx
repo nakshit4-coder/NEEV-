@@ -33,8 +33,8 @@ export const ReceiptModal: React.FC<Props> = ({ payment, student, courseName, on
           </div>
         </div>
 
-        <div className="p-6 space-y-5">
-          <div className="flex items-start justify-between border-b border-slate-200 pb-4">
+        <div className="p-4 sm:p-6 space-y-5 max-h-[85vh] overflow-y-auto">
+          <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 border-b border-slate-200 pb-4">
             <div>
               <BrandMark variant="dark" size="sm" showTagline />
               <p className="text-xs text-slate-500 mt-2">
@@ -42,7 +42,7 @@ export const ReceiptModal: React.FC<Props> = ({ payment, student, courseName, on
               </p>
               <p className="text-xs text-slate-500">+91 83548 57000 · +91 95996 63606</p>
             </div>
-            <div className="text-right">
+            <div className="sm:text-right">
               <p className="text-xs font-semibold text-slate-500">DEMONSTRATION RECEIPT</p>
               <p className="text-sm font-bold font-mono-num text-[#0B1739] mt-0.5">{payment.receiptNumber}</p>
               <p className="text-xs text-slate-500 mt-0.5">Date: {formatDateIN(payment.date)}</p>
@@ -69,7 +69,7 @@ export const ReceiptModal: React.FC<Props> = ({ payment, student, courseName, on
             </div>
           </div>
 
-          <div className="border border-slate-200 rounded-xl overflow-hidden">
+          <div className="border border-slate-200 rounded-xl overflow-x-auto">
             <table className="w-full text-xs">
               <thead className="bg-slate-50 border-b border-slate-200">
                 <tr>

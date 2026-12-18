@@ -350,7 +350,7 @@ export const CommunicationDocsApprovalsModule: React.FC<Props> = ({ mode, branch
                       placeholder="Decision remarks..."
                       value={decisionNote[req.id] || ''}
                       onChange={(e) => setDecisionNote({ ...decisionNote, [req.id]: e.target.value })}
-                      className="flex-1 min-w-[180px] h-8 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950"
+                      className="min-w-0 w-full sm:flex-1 sm:min-w-[180px] h-8 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950"
                     />
                     <button
                       onClick={() =>
